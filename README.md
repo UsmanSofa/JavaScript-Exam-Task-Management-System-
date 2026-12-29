@@ -65,5 +65,3 @@ Clearing the browser's site data or local storage will remove saved tasks.
 ## Project Demo
 
 [▶ Watch the Task Manager Demo](video/task-manager-demo-compressed.mp4)
-
-**Note:** Keep the `video` folder in the same project directory as this README so the relative video link works.
