@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+
+        <header>
+            <h1>My Tasks</h1>
+            <button class="primary" id="addBtn">+ Add Task</button>
+        </header>
+        <div class="tools" id="tools">
+
+            <input type="search" id="search"
+                placeholder="Search by title or description">
+
+            <select id="filter">
+                <option value="All">All Priorities</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+        </div>
+        <ul id="taskList">
+            <li class="task low">
+                <div class="info">
+                    <h2>Team Meeting</h2>
+                    <p>Join For Team Meeting</p>
+                    <small>
+                        <b>Low</b>
+                        Due 2026-12-15
+                    </small>
+                </div>
+                <div class="actions">
+                    <button>Edit</button>
+                    <button class="danger">Delete</button>
+                </div>
+            </li>
+        </ul>
+    </main>
+    <dialog id="taskDialog">
+        <form id="taskForm">
+            <h2 id="formTitle">Add Task</h2>
+            <label>
+                Title
+                <input type="text" id="title"
+                    placeholder="Enter task title">
+            </label>
+            <label>
+                Description
+                <textarea id="desc" rows="3"
+                    placeholder="Enter task description"></textarea>
+            </label>
+            <div class="row">
+                <label>
+                    Due Date
+                    <input type="date" id="due">
+                </label>
+                <label>
+                    Priority
+                    <select id="priority">
+                        <option value="Low">Low</option>
+                        <option value="Medium" selected>Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </label>
+            </div>
+            <div class="actions end">
+                <button type="button" id="cancelBtn">
+                    Cancel
+                </button>
+                <button type="submit" class="primary">
+                    Save Task
+                </button>
+            </div>
+        </form>
+    </dialog>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
